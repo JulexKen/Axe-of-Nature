@@ -1,0 +1,10 @@
+{
+  "item.axeofnature.axe_of_nature": "Топор Природы",
+  "itemGroup.axeofnature": "Топор Природы",
+  "hud.axeofnature.whirlwind_charge": "Вихрь: %s%%",
+  "message.axeofnature.whirlwind_activated": "Вихрь природы активирован!",
+  "message.axeofnature.whirlwind_deactivated": "Вихрь природы рассеялся.",
+  "message.axeofnature.whirlwind_broken": "Ваш вихрь сломлен!",
+  "message.axeofnature.whirlwind_enemy_stronger": "Вихрь противника сильнее!",
+  "message.axeofnature.whirlwinds_dispersed": "Вихри рассеялись!"
+}

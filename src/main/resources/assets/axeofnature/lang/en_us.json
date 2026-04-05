@@ -1,0 +1,10 @@
+{
+  "item.axeofnature.axe_of_nature": "Axe of Nature",
+  "itemGroup.axeofnature": "Axe of Nature",
+  "hud.axeofnature.whirlwind_charge": "Whirlwind: %s%%",
+  "message.axeofnature.whirlwind_activated": "Nature's Whirlwind activated!",
+  "message.axeofnature.whirlwind_deactivated": "Nature's Whirlwind dispersed.",
+  "message.axeofnature.whirlwind_broken": "Your whirlwind was shattered!",
+  "message.axeofnature.whirlwind_enemy_stronger": "The enemy's whirlwind is stronger!",
+  "message.axeofnature.whirlwinds_dispersed": "Both whirlwinds have dispersed!"
+}
